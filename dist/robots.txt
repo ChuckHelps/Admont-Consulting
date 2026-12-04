@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://admontconsulting.com/sitemap.xml
